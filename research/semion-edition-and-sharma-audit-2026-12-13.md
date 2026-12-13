@@ -37,3 +37,8 @@ The verified Hopkins 2013 deck and the [2026 ARCNL analyzer study](https://ir.ar
 `10sccmH2_20sccmN2_300W_10mTorr_95eV.csv 3521 9eb6c3541181bf4c27f8630b2c641aace378288ca551166782f1564073df87e9`
 
 `10sccmH2_20sccmN2_300W_10mTorr_grounded.csv 3561 7f991170408deb1aecc283d4a1e31228ac41bc72de5b3dffdb9b0a2ab5a3678b`
+
+## Two subsequent owner-supplied PDFs
+
+- **Denieffe et al., 2011:** the 339,951-byte, nine-page circulation copy contains the same work as existing S14 (589,018 bytes in the historical archive); retain as a separate rendition rather than counting a new paper or replacing the archived copy. See [Ulster record](https://pure.ulster.ac.uk/files/11238419/0022-3727_44_7_075205.pdf). The separate grid-current measurements complement the optical-overlap test, but are not a commercial revision drawing.
+- **Ghosh et al., EPS 2015 P2.172:** new to the historical inventory. The four-page attachment matches the proceedings paper [A novel gridded retarding field energy analyzer for IEDF measurement](https://info.fusion.ciemat.es/OCS/EPS2015ABS/pdf/P2.172.pdf#page=1). Page 2 Fig. 2 is a dimensioned assembly; page 3 Fig. 3 compares collector-current traces. This is an independent helicon-plasma research analyzer, not an Impedans variant or a drop-in Semion stack. Attachment held privately (1,505,741 bytes as shown by Library); both direct proceedings download routes returned HTTP 503 in this pass, so no upstream byte identity claim.
