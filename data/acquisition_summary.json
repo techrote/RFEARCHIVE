@@ -1,0 +1,38 @@
+{
+  "report_utc": "2026-12-10T17:43:08.762233+00:00",
+  "total": 95,
+  "status_counts": {
+    "pdf_candidate_identity_review_required": 58,
+    "unresolved": 36,
+    "manual_unlocated": 1
+  },
+  "category_counts": {
+    "A": {
+      "total": 8,
+      "downloaded": 6
+    },
+    "B": {
+      "total": 3,
+      "downloaded": 3
+    },
+    "M": {
+      "total": 24,
+      "downloaded": 19
+    },
+    "P": {
+      "total": 18,
+      "downloaded": 12
+    },
+    "S": {
+      "total": 32,
+      "downloaded": 11
+    },
+    "T": {
+      "total": 10,
+      "downloaded": 7
+    }
+  },
+  "candidate_bytes": 209775065,
+  "candidate_hashes": 58,
+  "wayback_candidates": 12
+}
