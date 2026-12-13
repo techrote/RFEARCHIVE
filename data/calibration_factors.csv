@@ -1,0 +1,7 @@
+marks_above_serial,button_family,marks_below_1_low_sensitivity,marks_below_2_standard_sensitivity,marks_below_3_high_sensitivity,source,note
+1,pDC / 800,37100,341000,4620000,M02 PDF pages 4–5,"Nominal software flux factors, units not established here; verify hardware revision"
+2,2500,53000,632000,8560000,M02 PDF pages 4–5,"Nominal software flux factors, units not established here; verify hardware revision"
+3,Vertex,224000,632000,8560000,M02 PDF pages 4–5,"Nominal software flux factors, units not established here; verify hardware revision"
+4,5 keV,53000,632000,8560000,M02 PDF pages 4–5,"Nominal software flux factors, units not established here; verify hardware revision"
+5,3 keV,53000,632000,8560000,M02 PDF pages 4–5,"Nominal software flux factors, units not established here; verify hardware revision"
+6,High pressure 2500,53000,632000,8560000,M02 PDF pages 4–5,"Nominal software flux factors, units not established here; verify hardware revision"
