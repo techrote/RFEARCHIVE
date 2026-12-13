@@ -1,0 +1,67 @@
+{
+  "scope": "Exact original research kit receipts; the files were recovered from the prior conversation, inspected and integrity-checked on 2026-12-13. The receipts identify the separate downloadable consolidated archive, not files committed to GitHub.",
+  "original_archives": [
+    {
+      "name": "Impedans_RFEA_Bibliographic_Recovery_Pass4.zip",
+      "size_bytes": 105535,
+      "sha256": "c74a5108b6e025b4c384ba63cc9572298456877cf0a19ada170ef56fa9b2e56c",
+      "file_count": 30,
+      "pdf_count": 0
+    },
+    {
+      "name": "Impedans_RFEA_Expanded_Archive_Pass3.zip",
+      "size_bytes": 71778,
+      "sha256": "c9fe0a836c9e3f6d318ab115026568ad4ec84e484d0f5c347e14da0a0b5ea998",
+      "file_count": 21,
+      "pdf_count": 0
+    },
+    {
+      "name": "Impedans_RFEA_Pass6_Original_PDF_Retrieval.zip",
+      "size_bytes": 240342,
+      "sha256": "8ad677fe15b27ca47487cfaa01f5ed809dcc8d20c6857d4f1ff6a32bb08c673e",
+      "file_count": 53,
+      "pdf_count": 0
+    },
+    {
+      "name": "Impedans_RFEA_Pass7_Retry_And_Validation.zip",
+      "size_bytes": 43925,
+      "sha256": "bdbda12db37315811aba8c8ab384997aefb9722ce1811b7f09753fbf0cabc897",
+      "file_count": 8,
+      "pdf_count": 0
+    },
+    {
+      "name": "Impedans_RFEA_Reassembled_Archive.zip",
+      "size_bytes": 47634,
+      "sha256": "c706c8b7c2bd2cc4344c5250675ba60903a281bc266e75aac2ea782eb27b6f83",
+      "file_count": 15,
+      "pdf_count": 0
+    },
+    {
+      "name": "Impedans_RFEA_Reference_Recovery_Kit.zip",
+      "size_bytes": 26505,
+      "sha256": "edf0a2578bc342603a799d09c03d30fddd7734cd8aef61145e9fc96709a59787",
+      "file_count": 9,
+      "pdf_count": 0
+    },
+    {
+      "name": "Impedans_RFEA_Targeted_Recovery_Pass5.zip",
+      "size_bytes": 167378,
+      "sha256": "158284b70f0f05a064e0b850784718a21c9963a76a12a63801e2dc5a079ea4b8",
+      "file_count": 43,
+      "pdf_count": 0
+    }
+  ],
+  "original_retrieval_report": {
+    "name": "pdf_retrieval_report.json",
+    "size_bytes": 56761,
+    "sha256": "63170e60c1d92e6da26ec9174fea03e159e8cb58fc1f91d4bd6b85debdcb85b9"
+  },
+  "consolidated_download": {
+    "name": "RFEARCHIVE_Recovery_2026-12-10.zip",
+    "size_bytes": 1006173,
+    "sha256": "10d85089391fbc3b12b1c9896d21d451c7361ebab308b596056e128e824d3166",
+    "working_copy_file_count": 62,
+    "zip_crc_test": "PASS",
+    "candidate_pdf_binaries_included": 0
+  }
+}
