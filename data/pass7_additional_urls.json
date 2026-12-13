@@ -1,0 +1,161 @@
+{
+  "scope": "New URL candidates from Pass 7 overlay relative to Pass 6 targets",
+  "changes": [
+    {
+      "id": "A13",
+      "kind": "direct_urls",
+      "urls": [
+        "https://www.impedans.com/wp-content/uploads/2023/03/SE11-AppNote.pdf",
+        "https://www.impedans.com/wp-content/uploads/2023/03/SE11-Appnote.pdf"
+      ],
+      "status": "historical retry candidate; not revalidated"
+    },
+    {
+      "id": "A14",
+      "kind": "direct_urls",
+      "urls": [
+        "https://www.impedans.com/wp-content/uploads/2023/03/SE02-AppNote.pdf",
+        "https://www.impedans.com/wp-content/uploads/2023/03/SE02-Appnote.pdf"
+      ],
+      "status": "historical retry candidate; not revalidated"
+    },
+    {
+      "id": "M06",
+      "kind": "direct_urls",
+      "urls": [
+        "https://www.impedans.com/wp-content/uploads/2025/01/Semion-Standard-Technical-Presentation.pdf",
+        "https://impedans.com/wp-content/uploads/2025/01/Semion-Standard-Technical-Presentation.pdf"
+      ],
+      "status": "historical retry candidate; not revalidated"
+    },
+    {
+      "id": "M12",
+      "kind": "direct_urls",
+      "urls": [
+        "https://impedans.com/wp-content/uploads/2021/12/Quantum_BR-0013-03.pdf"
+      ],
+      "status": "historical retry candidate; not revalidated"
+    },
+    {
+      "id": "M13",
+      "kind": "direct_urls",
+      "urls": [
+        "https://impedans.com/wp-content/uploads/2021/12/Semion_ALD_ALE_Applications.pdf"
+      ],
+      "status": "historical retry candidate; not revalidated"
+    },
+    {
+      "id": "P10",
+      "kind": "landing_urls",
+      "urls": [
+        "https://patents.google.com/patent/JP7743276B2/ja"
+      ],
+      "status": "historical retry candidate; not revalidated"
+    },
+    {
+      "id": "P11",
+      "kind": "direct_urls",
+      "urls": [
+        "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12749649"
+      ],
+      "status": "historical retry candidate; not revalidated"
+    },
+    {
+      "id": "P12",
+      "kind": "direct_urls",
+      "urls": [
+        "https://data.epo.org/publication-server/rest/v1.2/publication-dates/2025-07-23/patents/EP4376050NWB1/document.pdf",
+        "https://data.epo.org/publication-server/rest/v1.0/publication-dates/2025-07-23/patents/EP4376050NWB1/document.pdf"
+      ],
+      "status": "historical retry candidate; not revalidated"
+    },
+    {
+      "id": "P14",
+      "kind": "direct_urls",
+      "urls": [
+        "https://data.epo.org/publication-server/rest/v1.2/publication-dates/2025-12-03/patents/EP4293700NWB8/document.pdf",
+        "https://data.epo.org/publication-server/rest/v1.0/publication-dates/2025-12-03/patents/EP4293700NWB8/document.pdf"
+      ],
+      "status": "historical retry candidate; not revalidated"
+    },
+    {
+      "id": "P15",
+      "kind": "direct_urls",
+      "urls": [
+        "https://data.epo.org/publication-server/rest/v1.2/publication-dates/2026-05-13/patents/EP4682943NWA3/document.pdf",
+        "https://data.epo.org/publication-server/rest/v1.0/publication-dates/2026-05-13/patents/EP4682943NWA3/document.pdf"
+      ],
+      "status": "historical retry candidate; not revalidated"
+    },
+    {
+      "id": "P16",
+      "kind": "direct_urls",
+      "urls": [
+        "https://data.epo.org/publication-server/rest/v1.2/publication-dates/2026-03-11/patents/EP4657509NWA3/document.pdf",
+        "https://data.epo.org/publication-server/rest/v1.0/publication-dates/2026-03-11/patents/EP4657509NWA3/document.pdf"
+      ],
+      "status": "historical retry candidate; not revalidated"
+    },
+    {
+      "id": "S10",
+      "kind": "landing_urls",
+      "urls": [
+        "https://www.academia.edu/96414712/Relative_calibration_of_a_retarding_field_energy_analyzer_sensor_array_for_spatially_resolved_measurements_of_the_ion_flux_and_ion_energy_in_low_temperature_plasmas"
+      ],
+      "status": "historical retry candidate; not revalidated"
+    },
+    {
+      "id": "S25",
+      "kind": "direct_urls",
+      "urls": [
+        "https://pure.tue.nl/ws/portalfiles/portal/176341618/acs.chemmater.1c00781.pdf"
+      ],
+      "status": "historical retry candidate; not revalidated"
+    },
+    {
+      "id": "S25",
+      "kind": "landing_urls",
+      "urls": [
+        "https://www.finna.fi/Record/aaltodoc.123456789_108916",
+        "https://aaltodoc.aalto.fi/handle/123456789/108916"
+      ],
+      "status": "historical retry candidate; not revalidated"
+    },
+    {
+      "id": "S26",
+      "kind": "landing_urls",
+      "urls": [
+        "https://hal.science/hal-01865123v1",
+        "https://pubs.aip.org/aip/apl/article-abstract/108/9/093109/31704/Measuring-ion-velocity-distribution-functions"
+      ],
+      "status": "historical retry candidate; not revalidated"
+    },
+    {
+      "id": "S30",
+      "kind": "landing_urls",
+      "urls": [
+        "https://oro.open.ac.uk/36578/",
+        "https://www.researchgate.net/publication/260308946_Ion_flux_and_ion_distribution_function_measurements_in_synchronously_pulsed_inductively_coupled_plasmas"
+      ],
+      "status": "historical retry candidate; not revalidated"
+    },
+    {
+      "id": "T09",
+      "kind": "direct_urls",
+      "urls": [
+        "https://pure.tue.nl/ws/portalfiles/portal/183284224/20210915_CO_Arts_hf.pdf",
+        "https://pure.tue.nl/ws/files/183284224/20210915_CO_Arts_hf.pdf"
+      ],
+      "status": "historical retry candidate; not revalidated"
+    },
+    {
+      "id": "T09",
+      "kind": "landing_urls",
+      "urls": [
+        "https://research.tue.nl/en/publications/conformality-and-the-role-of-ions-during-plasma-assisted-atomic-l/"
+      ],
+      "status": "historical retry candidate; not revalidated"
+    }
+  ]
+}
+
