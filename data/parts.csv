@@ -1,0 +1,46 @@
+part_number,family,description,source,availability
+02-0121-03,Semion Standard,Single electronics,W01,Historical identifier only; current availability unknown
+02-0122-03,Semion Standard,Multi electronics,W01,Historical identifier only; current availability unknown
+02-0117-03,Semion Standard,Single feedthrough,W01,Historical identifier only; current availability unknown
+02-0118-03,Semion Standard,Multi feedthrough,W01,Historical identifier only; current availability unknown
+02-0545-01,Semion Standard,Single time-resolved feedthrough; grounded holder,W01,Historical identifier only; current availability unknown
+02-0546-01,Semion Standard,Multi time-resolved feedthrough; grounded holder,W01,Historical identifier only; current availability unknown
+02-0390-01,Semion Standard,50 mm single holder,W01,Historical identifier only; current availability unknown
+02-0399-01,Semion Standard,70 mm single holder,W01,Historical identifier only; current availability unknown
+02-0423-01,Semion Standard,150 mm 7-sensor holder,W01,Historical identifier only; current availability unknown
+02-0435-01,Semion Standard,200 mm 9-sensor holder,W01,Historical identifier only; current availability unknown
+02-0447-01,Semion Standard,300 mm 13-sensor holder,W01,Historical identifier only; current availability unknown
+02-0450-01,Semion Standard,450 mm 13-sensor holder,W01,Historical identifier only; current availability unknown
+02-0333-01,Semion Standard,Low-density button,W01,Historical identifier only; current availability unknown
+02-0007-05,Semion Standard,Standard-density button,W01,Historical identifier only; current availability unknown
+02-0336-01,Semion Standard,High-density button,W01,Historical identifier only; current availability unknown
+02-0550-02,Semion 3 keV,Electronics,W03,Historical identifier only; current availability unknown
+02-0548-01,Semion 3 keV,Feedthrough,W03,Historical identifier only; current availability unknown
+02-0387-01,Semion 3 keV,50 mm holder,W03,Historical identifier only; current availability unknown
+02-0396-01,Semion 3 keV,70 mm holder,W03,Historical identifier only; current availability unknown
+02-0405-01,Semion 3 keV,100 mm holder,W03,Historical identifier only; current availability unknown
+02-0417-01,Semion 3 keV,150 mm holder,W03,Historical identifier only; current availability unknown
+02-0429-01,Semion 3 keV,200 mm holder,W03,Historical identifier only; current availability unknown
+02-0441-01,Semion 3 keV,300 mm holder,W03,Historical identifier only; current availability unknown
+02-0369-01,Semion 3 keV,Low-density button,W03,Historical identifier only; current availability unknown
+02-0366-01,Semion 3 keV,Standard-density button,W03,Historical identifier only; current availability unknown
+02-0372-01,Semion 3 keV,High-density button,W03,Historical identifier only; current availability unknown
+02-0549-01,Semion pDC,Electronics,W02,Historical identifier only; current availability unknown
+02-0754-01,Semion pDC,Feedthrough,W02,Historical identifier only; current availability unknown
+02-0528-01,Semion pDC,50 mm holder,W02,Historical identifier only; current availability unknown
+02-0551-01,Semion pDC,70 mm holder,W02,Historical identifier only; current availability unknown
+02-0531-01,Semion pDC,100 mm holder,W02,Historical identifier only; current availability unknown
+02-0534-01,Semion pDC,150 mm holder,W02,Historical identifier only; current availability unknown
+02-0537-01,Semion pDC,200 mm holder,W02,Historical identifier only; current availability unknown
+02-0540-01,Semion pDC,300 mm holder,W02,Historical identifier only; current availability unknown
+02-0342-01,Semion pDC,Low-density button,W02,Historical identifier only; current availability unknown
+02-0339-01,Semion pDC,Standard-density button,W02,Historical identifier only; current availability unknown
+02-0345-01,Semion pDC,High-density button,W02,Historical identifier only; current availability unknown
+02-0129-01,Quantum,Electronics,W04,Historical identifier only; current availability unknown
+02-0130-02,Quantum,Feedthrough,W04,Historical identifier only; current availability unknown
+02-0132-01,Quantum,100 mm holder,W04,Historical identifier only; current availability unknown
+02-0131-01,Quantum,300 mm holder,W04,Historical identifier only; current availability unknown
+02-0474-02,Quantum,Low-density button,W04,Historical identifier only; current availability unknown
+02-0133-01,Quantum,Standard-density button,W04,Historical identifier only; current availability unknown
+02-0477-01,Quantum,High-density button,W04,Historical identifier only; current availability unknown
+02-0134-01,Quantum,Calibration button,W04,Historical identifier only; current availability unknown
