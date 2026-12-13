@@ -1,0 +1,18 @@
+# Impedans RFEA: follow-up primary-source sweep
+
+13 December 2026, after [Pass 7](pass7-local-retry-2026-12-13.md). One new original PDF is retained privately. This is a source finding, not a manufacturer drawing or a verified replacement specification.
+
+## New original: legacy Semion 2500
+
+[Manufacturer brochure served by CCR, PDF p.4](https://www.ccrprocessproducts.com/wp-content/uploads/customfield/Semion_2500.pdf#page=4), six pages, 2,361,278 bytes, SHA-256 `26a5d49e1e1f5d26680342c3c73427e4bee2e3b1670e4fd0dd4f3a254ab9b808`, embedded creation date Nov 2012. Retrieved and identified as an original-brand brochure, not a reconstruction. The 2500 sheet distinguishes a 32 mm button diameter, a 5 mm **holder** thickness, three/four-grid configurations, and several material options. Its stated ion-energy range depends on bias. This is distinct from the 2011 R1.0 sheet, whose identical SHA-256 confirms that link is the already recovered M03, not a second new acquisition. Neither brochure fixes the fit or internal stack of a later puck.
+
+## What the revisions do and do not establish
+
+- [Denieffe et al. 2011, figs. 2–3](https://pure.ulster.ac.uk/files/11238419/0022-3727_44_7_075205.pdf#page=5) identify their three-grid research Semion assembly as the 70 mm casing specimen. They distinguish the grid mesh's approximately 14–15 µm openings, 4 µm nickel foil, and 235 µm mica separation from its case apertures. Do not transfer any of those dimensions to a 32 mm replacement button without an exact matching specimen or drawing.
+- [Impedans Nov 2024 standard technical presentation, p.17](https://new.impedans.com/wp-content/uploads/2025/01/Semion-Standard-Technical-Presentation.pdf#page=17) identifies square 20 µm nickel-grid openings in its illustrated four-grid configuration. Indexed first-party text was inspectable; this attempt's binary download returned 404, so M06 remains unresolved as a saved original. The difference from Denieffe is a reason to record assembly and revision, not an error to average away.
+- [Talley 2018, NC State](https://repository.lib.ncsu.edu/server/api/core/bitstreams/ff0c3125-b68e-4a38-b60f-a4edd00346a4/content#page=1), chapters 2–3, gives dimensioned tables and figures for a lab-built high-voltage stack and treats gap-dependent field effects. Library indexing exposes the text; direct retrieval returned a bot-verification page, not a PDF. T06 remains unresolved as a binary. Do not treat its lab prototype as an OEM Semion drawing.
+- [2026 Ruhr primary data record](https://doi.org/10.60517/ac6ec342-762d-43c3-b4db-e6fde38d8828) is a separate experimental deposit, linked to [the article](https://iopscience.iop.org/article/10.1088/1361-6501/aebeed/meta). The paper describes Semion ion-flux readings as uncalibrated; it is a relative-trend witness, not an absolute replacement calibration.
+
+## Still open
+
+The [December 2020 Quick Start, p.12](https://impedans.com/wp-content/uploads/2021/12/Semion-Quick-Start-Guide.pdf#page=12) confirms that the software Help menu exposes a user manual; it does not establish that current installers carry the cited Rev 2.7. The indexed product page lists a Software Downloads control, but I verified no public Semion installer, help payload, or original 60-page Rev 2.7 binary. Vendor product and resource URLs returned 404 in this retrieval path; public archive snapshots did not expose a verified installer link in this pass. The best sources still worth testing are an original acquisition PC, its installer backup, or an original distribution disc. Inspect any candidate package statically before attempting to run it.
